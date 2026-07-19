@@ -1,0 +1,18 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "72 kg",
+      "goal": "Marathon training with high carbohydrate intake and optimized pre/during/post-workout nutrition timing",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers full day with 3 meals and 2-3 snacks totaling 3000-3500 calories",
+      "Carbohydrates comprise 55-65% of total daily calories with emphasis on complex carbs",
+      "Includes specific pre-workout, during-workout, and post-workout nutrition recommendations with timing",
+      "All meals and snacks are concise, practical, and achievable for a single day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a professional endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around training sessions, including pre-workout, during-workout, and post-workout nutrition"
+  }
+]

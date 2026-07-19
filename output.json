@@ -1,0 +1,23 @@
+[
+  {
+    "output": "# One-Day Meal Plan for Marathon Training Athlete\n\nHere is a one-day meal plan for an athlete training for a marathon with optimized carbohydrate intake and strategic nutrition timing:\n\n* **Calorie Target:** Approximately 3,200 calories\n* **Macronutrient Breakdown:** Protein (130g), Fat (85g), Carbs (480g)\n\n## Meal Plan:\n\n* **Breakfast (7:00 AM):** Oatmeal (100g dry weight) with banana (150g), honey (20g), and whole milk (240g). Side of whole wheat toast (60g) with almond butter (20g).\n    * Protein: 18g, Fat: 12g, Carbs: 95g\n\n* **Pre-Workout Snack (9:30 AM - 1 hour before run):** Sports drink (500mL) with 6% carbohydrates and granola bar (50g).\n    * Protein: 5g, Fat: 4g, Carbs: 65g\n\n* **Post-Workout Recovery (11:00 AM - within 30 minutes of finishing):** Chocolate milk (500mL) with white bread sandwich (120g bread) containing turkey breast (80g) and jam (20g).\n    * Protein: 28g, Fat: 12g, Carbs: 95g\n\n* **Lunch (1:30 PM):** Brown rice (150g cooked) with grilled chicken breast (150g), steamed carrots (100g), and peas (80g). Olive oil drizzle (15mL).\n    * Protein: 42g, Fat: 12g, Carbs: 85g\n\n* **Afternoon Snack (4:00 PM):** Greek yogurt (200g, plain) with granola (40g), raisins (30g), and almonds (20g).\n    * Protein: 20g, Fat: 14g, Carbs: 65g\n\n* **Dinner (7:00 PM):** Baked salmon (140g) with sweet potato (250g) and steamed broccoli (150g). Olive oil (10mL).\n    * Protein: 32g, Fat: 18g, Carbs: 60g\n\n* **Evening Snack (9:30 PM):** Bagel (85g) with peanut butter (25g).\n    * Protein: 15g, Fat: 13g, Carbs: 45g\n\n---\n\nThis meal plan prioritizes **high-quality carbohydrates** to fuel endurance training, includes **strategic pre/post-workout nutrition** for optimal performance and recovery, and provides **adequate protein** for muscle repair and adaptation. The timing ensures sustained energy throughout the day and accelerated recovery from marathon training sessions.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "72 kg",
+        "goal": "Marathon training with high carbohydrate intake and optimized pre/during/post-workout nutrition timing",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan covers full day with 3 meals and 2-3 snacks totaling 3000-3500 calories",
+        "Carbohydrates comprise 55-65% of total daily calories with emphasis on complex carbs",
+        "Includes specific pre-workout, during-workout, and post-workout nutrition recommendations with timing",
+        "All meals and snacks are concise, practical, and achievable for a single day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a professional endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around training sessions, including pre-workout, during-workout, and post-workout nutrition"
+    },
+    "score": 9,
+    "reasoning": "The solution comprehensively meets all mandatory requirements with precise caloric targets, detailed macronutrient breakdowns, and specific meal timing. The carbohydrate emphasis is appropriate for marathon training at 60% of total calories. Pre- and post-workout nutrition is well-strategized with appropriate timing windows. The only notable gap is the lack of explicit 'during-workout' nutrition guidance (though the sports drink could serve this purpose). The meal plan is practical and achievable. The extra snack (4 vs. 2-3 specified) is a minor structural deviation but doesn't undermine the quality of the plan."
+  }
+]

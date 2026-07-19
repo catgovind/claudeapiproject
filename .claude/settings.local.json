@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(python -c \"import json,sys; nb=json.load\\(sys.stdin\\); [print\\(c.get\\('id'\\), '->', repr\\(''.join\\(c['source']\\)\\)[:200]\\) for c in nb['cells']]\")",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
